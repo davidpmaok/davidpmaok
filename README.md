@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hey, I'm David 👋
 
-<!--
-**davidpmaok/davidpmaok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer scientist and software engineer with a background in distributed systems, cloud infrastructure, and security.
 
-Here are some ideas to get you started:
+🎓 Ph.D. in Computer Science — University of Washington  
+💻 Previously at ExtraHop and Qumulo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Interests
+
+- Distributed systems & architecture
+- AI & autonomous agents
+- Cybersecurity & privacy
+- Open source & self-hosting
+
+### 🛠️ Technologies
+
+`Python` `Rust` `Go` `C++` `Linux` `Docker`
+
+### 🌲 Beyond code
+
+Family man, mountain biker, hiking enthusiast, amateur chess player, and coffee lover.
+
+Most of my repositories are personal experiments and weekend projects.
+
+*Always learning, always tinkering.*
